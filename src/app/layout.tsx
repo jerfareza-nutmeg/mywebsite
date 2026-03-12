@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import Link from "next/link";
+import Script from "next/script";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -40,6 +41,11 @@ export default function RootLayout({
           </div>
         </nav>
         <main className="mx-auto max-w-3xl px-6 py-16">{children}</main>
+        <Script
+          src="https://reza-dev-3.book.dev.ntmg.com/chat-embed.js"
+          data-api-key="DrzNDIJC0oaaZPKVAx2NR5SbH8OtXsKj2CYbXtbt"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
